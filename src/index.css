@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f6f7fb;
+}
+
+.screen {
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.progress {
+  height: 6px;
+  background: #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.bar {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.5s ease;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  animation: fade 0.4s ease;
+}
+
+.options {
+  margin-top: 20px;
+}
+
+.option {
+  padding: 40px;
+  margin-bottom: 10px;
+  background: #f0f2f5;
+  font-size: 22px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.correct {
+  background: #c8f7c5;
+}
+
+.timer {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.paused {
+  text-align: center;
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+
+.end {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
